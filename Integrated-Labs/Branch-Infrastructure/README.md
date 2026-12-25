@@ -2,6 +2,8 @@
 
 A small enterprise branch network designed and implemented using Cisco Packet Tracer. The network separates departments using VLANs, uses VLSM for efficient IP address allocation, and connects the branch to two ISP routers for primary and backup connectivity.
 
+![Enterprise Branch Network Topology](./topology.png)
+
 ## Project Details
 
 - **Tool:** Cisco Packet Tracer

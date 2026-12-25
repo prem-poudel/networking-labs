@@ -24,7 +24,7 @@ A small branch office network with two departments (Human Resources and Engineer
 
 ## Topology
 
-![Topology](screenshots/topology.png)
+![Topology](topology.png)
 
 ## IP Design
 | Segment | Requirement |
